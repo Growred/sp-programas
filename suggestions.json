@@ -1,27 +1,16 @@
 {
-  "updated_at": "27/11/2026 as 19:47",
+  "updated_at": "30/11/2026 as 23:55",
   "items": [
     {
-      "name": "Tributo à Roberto Leal",
-      "category": "evento",
+      "name": "MUSEU DAS CULTURAS INDÍGENAS",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/125936?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "O Que Tem na Cozinha",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/96122?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": "https://bileto.sympla.com.br/event/95807?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "ARENA STAR LASER - Shopping Metrô Santa Cruz",
@@ -103,17 +92,6 @@
       "link": "https://bileto.sympla.com.br/event/117081?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "MAGIA DUO 2026 apresenta Alice no País das Maravilhas",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/127377?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
       "name": "Acesso no TEATRO ESTÚDIO",
       "category": "evento",
       "desc": "",
@@ -140,15 +118,15 @@
       "link": "https://bileto.sympla.com.br/event/128729?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Black Friday Válido até 28/02/27 - Museu da Imaginação",
-      "category": "passeio",
+      "name": "MORUMBI PARK",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/116303?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": "https://bileto.sympla.com.br/event/99696?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "YOGateria (Yoga com Gatinhos) + Hora do Churu",
@@ -173,7 +151,31 @@
       "link": "https://bileto.sympla.com.br/event/104934?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Degustação às cegas com especialistas e jornalistas da Folha avaliou 57 produtos em seis categorias",
+      "name": "ALICE NO PAÍS DAS MARAVILHAS - UM MUSICAL DESCONCERTANTE",
+      "category": "musical",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "musical"
+      ],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/120315?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "O escolhido / A última estação - EBA",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/130766?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "Ingressos para apresentações já podem ser retirados; conferênca acontece até quinta (3), com debates com BK', Leci Brandão e Péricles",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -184,7 +186,7 @@
       "link": ""
     },
     {
-      "name": "VersÃµes com dulÃ§or equilibrado se destacam entre recheios irregulares",
+      "name": "MiojolÃ¢ndia reabre na Liberdade com miojo proteico e lÃ¡men picante",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -195,8 +197,8 @@
       "link": ""
     },
     {
-      "name": "Receitas de chocolate com notas cÃ­tricas se sobressaem em teste",
-      "category": "evento",
+      "name": "Evento terÃ¡ shows de Anitta e de BaianaSystem com Gilberto Gil",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -241,40 +243,41 @@
       "link": ""
     },
     {
-      "name": "Shopping de SP faz programação de Natal especial para pets",
-      "category": "evento",
-      "desc": "Shopping de SP faz programação de Natal especial para pets",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/27/shopping-de-sp-faz-programacao-de-natal-especial-para-pets.ghtml"
-    },
-    {
-      "name": "Shows de Wesley Safadão, Joelma e Sidney Magal, festival de K-pop, circo e feiras gratuitas: veja o que fazer em SP",
+      "name": "Paula Fernandes estreia turnê que celebra 30 anos de carreira em SP",
       "category": "show",
-      "desc": "Shows de Wesley Safadão, Joelma e Sidney Magal, festival de K-pop, circo e feiras gratuitas: veja o que fazer em SP",
+      "desc": "Paula Fernandes estreia turnê que celebra 30 anos de carreira em SP",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [
-        "feira",
+        "estreia"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/30/paula-fernandes-estreia-turne-que-celebra-30-anos-de-carreira-em-sp.ghtml"
+    },
+    {
+      "name": "Festival de Finos Filmes: 13ª edição tem curtas de terror de Jordan Peele e sessão especial de 'Doces Bárbaros' em SP",
+      "category": "cinema",
+      "desc": "Festival de Finos Filmes: 13ª edição tem curtas de terror de Jordan Peele e sessão especial de 'Doces Bárbaros' em SP",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
         "festival"
       ],
       "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/27/shows-de-wesley-safadao-joelma-e-sidney-magal-festival-de-k-pop-circo-e-feiras-gratuitas-veja-o-que-fazer-em-sp.ghtml"
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/28/festival-de-finos-filmes-13a-edicao-tem-curtas-de-terror-de-jordan-peele-e-sessao-especial-de-doces-barbaros-em-sp.ghtml"
     },
     {
-      "name": "Copa de Museus: instituições culturais de SP disputam campeonato de futebol; veja como assistir aos jogos",
-      "category": "passeio",
-      "desc": "Copa de Museus: instituições culturais de SP disputam campeonato de futebol; veja como assistir aos jogos",
+      "name": "Show em SP toca músicas de 'Donkey Kong' com compositor das trilhas do jogo",
+      "category": "show",
+      "desc": "Show em SP toca músicas de 'Donkey Kong' com compositor das trilhas do jogo",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
       "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/26/copa-de-museus-instituicoes-culturais-de-sp-disputam-campeonato-de-futebol-veja-como-assistir-aos-jogos.ghtml"
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/28/show-em-sp-toca-musicas-de-donkey-kong-com-compositor-das-trilhas-do-jogo.ghtml"
     }
   ]
 }
