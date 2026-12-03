@@ -1,28 +1,6 @@
 {
-  "updated_at": "30/11/2026 as 23:55",
+  "updated_at": "03/12/2026 as 13:06",
   "items": [
-    {
-      "name": "MUSEU DAS CULTURAS INDÍGENAS",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/95807?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "ARENA STAR LASER - Shopping Metrô Santa Cruz",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/118193?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
     {
       "name": "Museu do Futebol",
       "category": "passeio",
@@ -44,52 +22,6 @@
       "tags": [],
       "source": "Sympla",
       "link": "https://bileto.sympla.com.br/event/129309?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "ARENA STAR LASER",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/107843?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Luther King o Musical",
-      "category": "musical",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "musical"
-      ],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/128912?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Kades On Stage",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/128894?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Palazzo Verde",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/117081?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "Acesso no TEATRO ESTÚDIO",
@@ -118,7 +50,7 @@
       "link": "https://bileto.sympla.com.br/event/128729?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "MORUMBI PARK",
+      "name": "Sessões de Skate, Patins e Scooter na Pista do 21  Rajas Skatepark",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -126,7 +58,7 @@
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/99696?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": "https://bileto.sympla.com.br/event/71195?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "YOGateria (Yoga com Gatinhos) + Hora do Churu",
@@ -138,6 +70,17 @@
       "tags": [],
       "source": "Sympla",
       "link": "https://bileto.sympla.com.br/event/85262?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "ARENA STAR LASER - Shopping Metrô Santa Cruz",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/118193?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "MUSEU DAS ILUSÕES SP  SHOPPING SP MARKET",
@@ -164,6 +107,17 @@
       "link": "https://bileto.sympla.com.br/event/120315?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
+      "name": "Aulas Individuais",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/71486?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
       "name": "O escolhido / A última estação - EBA",
       "category": "evento",
       "desc": "",
@@ -175,8 +129,68 @@
       "link": "https://bileto.sympla.com.br/event/130766?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Ingressos para apresentações já podem ser retirados; conferênca acontece até quinta (3), com debates com BK', Leci Brandão e Péricles",
+      "name": "Palazzo Verde",
       "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/117081?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "Museu de Arte Sacra de São Paulo",
+      "category": "passeio",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/85130?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "Casa de Fado X - Festival de Fado e MPB - Zeca Baleiro 'Piano & Voz'",
+      "category": "show",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "festival",
+        "MPB"
+      ],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/128896?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "ABERRAÇÃO",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/130578?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "Ingressos para a apresentação podem ser retirados nesta terça-feira (1º); canções como 'Amazing Grace' e 'Noite Feliz' estarão no repertório",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "feira"
+      ],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "Complexo de salas CinÃ©polis assume cinema no shopping Ibirapuera",
+      "category": "cinema",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -186,18 +200,7 @@
       "link": ""
     },
     {
-      "name": "MiojolÃ¢ndia reabre na Liberdade com miojo proteico e lÃ¡men picante",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Evento terÃ¡ shows de Anitta e de BaianaSystem com Gilberto Gil",
+      "name": "Ãnibus levam o pÃºblico de graÃ§a Ã  Ã¡rvore de Natal do Ibirapuera",
       "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -208,8 +211,8 @@
       "link": ""
     },
     {
-      "name": "Panetones com frutas equilibradas e massa macia agradam jurados",
-      "category": "evento",
+      "name": "Karol ConkÃ¡ e Rincon SapiÃªncia fazem shows na SIM SÃ£o Paulo",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -219,20 +222,18 @@
       "link": ""
     },
     {
-      "name": "A ideia do Lina, restaurante que logo na porta tem a assinatura dos chefs Felipe Bronze e Bia Limoni, Ã© boa: onde a pasta encontra a brasa. Fazia tempo que queria provar as receitas de lÃ¡, mas toda vez que eu tentava fazer reserva, para noites de sexta ou sÃ¡bado, a agenda do restaurante jÃ¡ estava lotada.",
+      "name": "Quando alguÃ©m de fora do Rio me pede dicas de lugares bacanas na cidade, geralmente sugiro (entre outros) o ZazÃ¡ BistrÃ´, em Ipanema. E ele nÃ£o costuma decepcionar. Os trÃªs ambientes sÃ£o umas graÃ§as, a comida Ã© invariavelmente gostosa e os preÃ§os, atÃ© certo ponto, justos. Por que atÃ© certo ponto?",
       "category": "restaurante",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [
-        "italiano"
-      ],
+      "tags": [],
       "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "Veja cenas da conversa com Alex Atala, Arthur Paek e Zeca Camargo",
+      "name": "Em teste Ã s cegas, 57 panetones sÃ£o degustados para o Natal",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -243,41 +244,40 @@
       "link": ""
     },
     {
-      "name": "Paula Fernandes estreia turnê que celebra 30 anos de carreira em SP",
+      "name": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
       "category": "show",
-      "desc": "Paula Fernandes estreia turnê que celebra 30 anos de carreira em SP",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "estreia"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/30/paula-fernandes-estreia-turne-que-celebra-30-anos-de-carreira-em-sp.ghtml"
-    },
-    {
-      "name": "Festival de Finos Filmes: 13ª edição tem curtas de terror de Jordan Peele e sessão especial de 'Doces Bárbaros' em SP",
-      "category": "cinema",
-      "desc": "Festival de Finos Filmes: 13ª edição tem curtas de terror de Jordan Peele e sessão especial de 'Doces Bárbaros' em SP",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "festival"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/28/festival-de-finos-filmes-13a-edicao-tem-curtas-de-terror-de-jordan-peele-e-sessao-especial-de-doces-barbaros-em-sp.ghtml"
-    },
-    {
-      "name": "Show em SP toca músicas de 'Donkey Kong' com compositor das trilhas do jogo",
-      "category": "show",
-      "desc": "Show em SP toca músicas de 'Donkey Kong' com compositor das trilhas do jogo",
+      "desc": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
       "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/11/28/show-em-sp-toca-musicas-de-donkey-kong-com-compositor-das-trilhas-do-jogo.ghtml"
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/02/dj-vintage-culture-transforma-boeing-737-onibus-e-helicoptero-militar-em-atracoes-de-festa-de-musica-eletronica-em-sp.ghtml"
+    },
+    {
+      "name": "Conheça o Tuju: restaurante de SP é  eleito 3º melhor da América Latina em 'Oscar' da gastronomia mundial",
+      "category": "restaurante",
+      "desc": "Conheça o Tuju: restaurante de SP é  eleito 3º melhor da América Latina em 'Oscar' da gastronomia mundial",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/conheca-o-tuju-eleito-3o-melhor-restaurante-da-america-latina-em-oscar-da-gastronomia-mundial-g1-visitou-a-casa-em-sp.ghtml"
+    },
+    {
+      "name": "Festival de teatro em SP terá 68 sessões gratuitas com Taís Araujo, Drica Moraes, Eduardo Moscovis",
+      "category": "evento",
+      "desc": "Festival de teatro em SP terá 68 sessões gratuitas com Taís Araujo, Drica Moraes, Eduardo Moscovis",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "teatro",
+        "festival"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/01/festival-de-teatro-em-sp-tera-68-sessoes-gratuitas-com-tais-araujo-drica-moraes-eduardo-moscovis.ghtml"
     }
   ]
 }
