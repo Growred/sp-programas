@@ -1,5 +1,5 @@
 {
-  "updated_at": "03/12/2026 as 13:06",
+  "updated_at": "04/12/2026 as 19:36",
   "items": [
     {
       "name": "Museu do Futebol",
@@ -22,19 +22,6 @@
       "tags": [],
       "source": "Sympla",
       "link": "https://bileto.sympla.com.br/event/129309?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Acesso no TEATRO ESTÚDIO",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "teatro"
-      ],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/129186?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "Amália no TEATRO ESTÚDIO",
@@ -83,7 +70,7 @@
       "link": "https://bileto.sympla.com.br/event/118193?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "MUSEU DAS ILUSÕES SP  SHOPPING SP MARKET",
+      "name": "Museu da Imaginação 2026",
       "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -91,7 +78,7 @@
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/104934?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": "https://bileto.sympla.com.br/event/116303?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "ALICE NO PAÍS DAS MARAVILHAS - UM MUSICAL DESCONCERTANTE",
@@ -118,6 +105,17 @@
       "link": "https://bileto.sympla.com.br/event/71486?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
+      "name": "Jantar de Natal com Fado",
+      "category": "restaurante",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/129591?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
       "name": "O escolhido / A última estação - EBA",
       "category": "evento",
       "desc": "",
@@ -127,6 +125,17 @@
       "tags": [],
       "source": "Sympla",
       "link": "https://bileto.sympla.com.br/event/130766?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "O Jogo Duro do Amor",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/129108?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "Palazzo Verde",
@@ -151,21 +160,7 @@
       "link": "https://bileto.sympla.com.br/event/85130?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Casa de Fado X - Festival de Fado e MPB - Zeca Baleiro 'Piano & Voz'",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "festival",
-        "MPB"
-      ],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/128896?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "ABERRAÇÃO",
+      "name": "MORUMBI PARK",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -173,34 +168,23 @@
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/130578?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": "https://bileto.sympla.com.br/event/99696?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Ingressos para a apresentação podem ser retirados nesta terça-feira (1º); canções como 'Amazing Grace' e 'Noite Feliz' estarão no repertório",
+      "name": "Reestreias pavimentam caminho parao Dunesday, data que marca a estreia de  'Vingadores: Doutor Destino' e 'Duna: Parte 3'",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [
-        "feira"
+        "estreia"
       ],
       "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "Complexo de salas CinÃ©polis assume cinema no shopping Ibirapuera",
-      "category": "cinema",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Ãnibus levam o pÃºblico de graÃ§a Ã  Ã¡rvore de Natal do Ibirapuera",
+      "name": "Milton Nascimento Ã© homenageado em concerto natalino em SÃ£o Paulo",
       "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -211,7 +195,21 @@
       "link": ""
     },
     {
-      "name": "Karol ConkÃ¡ e Rincon SapiÃªncia fazem shows na SIM SÃ£o Paulo",
+      "name": "Grace Gianoukas estreia monÃ³logo 'Dora' no Teatro Ruth Escobar",
+      "category": "bar",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "estreia",
+        "teatro"
+      ],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "Jorge Mautner celebra 50 anos de seu segundo disco com show em SP",
       "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -222,13 +220,15 @@
       "link": ""
     },
     {
-      "name": "Quando alguÃ©m de fora do Rio me pede dicas de lugares bacanas na cidade, geralmente sugiro (entre outros) o ZazÃ¡ BistrÃ´, em Ipanema. E ele nÃ£o costuma decepcionar. Os trÃªs ambientes sÃ£o umas graÃ§as, a comida Ã© invariavelmente gostosa e os preÃ§os, atÃ© certo ponto, justos. Por que atÃ© certo ponto?",
-      "category": "restaurante",
+      "name": "A foto nas redes sociais mostra os seis ravioles sob bastante bottarga e o que aparenta ser uma chuva de ceboulette picada. O cardÃ¡pio fala em molho champanhe e um toque cÃ­trico. Na prÃ¡tica, o prato chega em cor monÃ³tona, doce e sem acidez",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [],
+      "tags": [
+        "exposicao"
+      ],
       "source": "Guia Folha",
       "link": ""
     },
@@ -244,6 +244,31 @@
       "link": ""
     },
     {
+      "name": "Shows, bares, festas e até esporte: Noturna SP estreia nesta sexta na TV Globo e mostra a diversidade da vida noturna na capital paulista",
+      "category": "show",
+      "desc": "Shows, bares, festas e até esporte: Noturna SP estreia nesta sexta na TV Globo e mostra a diversidade da vida noturna na",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "estreia",
+        "exposicao"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/shows-bares-festas-e-ate-esporte-noturna-sp-estreia-nesta-sexta-na-tv-globo-e-mostra-a-diversidade-da-vida-noturna-na-capital-paulista.ghtml"
+    },
+    {
+      "name": "CCXP, Ed Sheeran, K-Pop Open Air e Primavera Sound: veja o que fazer em SP",
+      "category": "evento",
+      "desc": "CCXP, Ed Sheeran, K-Pop Open Air e Primavera Sound: veja o que fazer em SP",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/ccpx-ed-sheeran-k-pop-open-air-e-primavera-sound-veja-o-que-fazer-em-sp.ghtml"
+    },
+    {
       "name": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
       "category": "show",
       "desc": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
@@ -253,31 +278,6 @@
       "tags": [],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/02/dj-vintage-culture-transforma-boeing-737-onibus-e-helicoptero-militar-em-atracoes-de-festa-de-musica-eletronica-em-sp.ghtml"
-    },
-    {
-      "name": "Conheça o Tuju: restaurante de SP é  eleito 3º melhor da América Latina em 'Oscar' da gastronomia mundial",
-      "category": "restaurante",
-      "desc": "Conheça o Tuju: restaurante de SP é  eleito 3º melhor da América Latina em 'Oscar' da gastronomia mundial",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/conheca-o-tuju-eleito-3o-melhor-restaurante-da-america-latina-em-oscar-da-gastronomia-mundial-g1-visitou-a-casa-em-sp.ghtml"
-    },
-    {
-      "name": "Festival de teatro em SP terá 68 sessões gratuitas com Taís Araujo, Drica Moraes, Eduardo Moscovis",
-      "category": "evento",
-      "desc": "Festival de teatro em SP terá 68 sessões gratuitas com Taís Araujo, Drica Moraes, Eduardo Moscovis",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "teatro",
-        "festival"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/01/festival-de-teatro-em-sp-tera-68-sessoes-gratuitas-com-tais-araujo-drica-moraes-eduardo-moscovis.ghtml"
     }
   ]
 }
