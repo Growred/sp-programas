@@ -1,17 +1,6 @@
 {
-  "updated_at": "04/12/2026 as 19:36",
+  "updated_at": "08/12/2026 as 00:19",
   "items": [
-    {
-      "name": "Museu do Futebol",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/96110?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
     {
       "name": "A Caixa Preta – Versão Demo",
       "category": "evento",
@@ -22,6 +11,17 @@
       "tags": [],
       "source": "Sympla",
       "link": "https://bileto.sympla.com.br/event/129309?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+    },
+    {
+      "name": "Nando Reis Especial 'Sou Delas' - Noites no Memorial",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": "https://bileto.sympla.com.br/event/128543?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
       "name": "Amália no TEATRO ESTÚDIO",
@@ -37,17 +37,6 @@
       "link": "https://bileto.sympla.com.br/event/128729?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "Sessões de Skate, Patins e Scooter na Pista do 21  Rajas Skatepark",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/71195?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
       "name": "YOGateria (Yoga com Gatinhos) + Hora do Churu",
       "category": "evento",
       "desc": "",
@@ -59,29 +48,42 @@
       "link": "https://bileto.sympla.com.br/event/85262?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
     },
     {
-      "name": "ARENA STAR LASER - Shopping Metrô Santa Cruz",
+      "name": "Premiação anunciou a listagem da 84ª edição nesta segunda-feira (7); Épico de Christopher Nolan recebeu nove indicações",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "feira"
+      ],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "The Town abre vendas de ingressos, com trÃªs modalidades de entrada",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/118193?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "source": "Guia Folha",
+      "link": ""
     },
     {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
+      "name": "Lola Young, Geese e Santos Bravos fazem sideshows do Lollapalooza",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/116303?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "source": "Guia Folha",
+      "link": ""
     },
     {
-      "name": "ALICE NO PAÍS DAS MARAVILHAS - UM MUSICAL DESCONCERTANTE",
+      "name": "Turma da MÃ´nica faz amigo secreto em espetÃ¡culo musical de Natal",
       "category": "musical",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -90,132 +92,6 @@
       "tags": [
         "musical"
       ],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/120315?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Aulas Individuais",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/71486?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Jantar de Natal com Fado",
-      "category": "restaurante",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/129591?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "O escolhido / A última estação - EBA",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/130766?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "O Jogo Duro do Amor",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/129108?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Palazzo Verde",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/117081?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Museu de Arte Sacra de São Paulo",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/85130?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "MORUMBI PARK",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/99696?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Reestreias pavimentam caminho parao Dunesday, data que marca a estreia de  'Vingadores: Doutor Destino' e 'Duna: Parte 3'",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "estreia"
-      ],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Milton Nascimento Ã© homenageado em concerto natalino em SÃ£o Paulo",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Grace Gianoukas estreia monÃ³logo 'Dora' no Teatro Ruth Escobar",
-      "category": "bar",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "estreia",
-        "teatro"
-      ],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Jorge Mautner celebra 50 anos de seu segundo disco com show em SP",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
       "source": "Guia Folha",
       "link": ""
     },
@@ -233,15 +109,41 @@
       "link": ""
     },
     {
-      "name": "Em teste Ã s cegas, 57 panetones sÃ£o degustados para o Natal",
-      "category": "evento",
+      "name": "Sesc Parque Dom Pedro 2Âº abre em SP com programacÌ§aÌo gratuita",
+      "category": "sesc",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [],
+      "tags": [
+        "ao-ar-livre"
+      ],
       "source": "Guia Folha",
       "link": ""
+    },
+    {
+      "name": "Memorial do Holocausto inaugura réplica do esconderijo de Anne Frank em SP",
+      "category": "evento",
+      "desc": "Memorial do Holocausto inaugura réplica do esconderijo de Anne Frank em SP",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/07/memorial-do-holocausto-inaugura-replica-do-esconderijo-de-anne-frank-em-sp.ghtml"
+    },
+    {
+      "name": "Hadestown estreia em SP em 2027 com Rodrigo Lombardi e Daniel Garcia no elenco",
+      "category": "evento",
+      "desc": "Hadestown estreia em SP em 2027 com Rodrigo Lombardi e Daniel Garcia no elenco",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "estreia"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/06/hadestown-estreia-em-sp-em-2027-com-rodrigo-lombardi-e-daniel-garcia-no-elenco.ghtml"
     },
     {
       "name": "Shows, bares, festas e até esporte: Noturna SP estreia nesta sexta na TV Globo e mostra a diversidade da vida noturna na capital paulista",
@@ -256,28 +158,6 @@
       ],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/shows-bares-festas-e-ate-esporte-noturna-sp-estreia-nesta-sexta-na-tv-globo-e-mostra-a-diversidade-da-vida-noturna-na-capital-paulista.ghtml"
-    },
-    {
-      "name": "CCXP, Ed Sheeran, K-Pop Open Air e Primavera Sound: veja o que fazer em SP",
-      "category": "evento",
-      "desc": "CCXP, Ed Sheeran, K-Pop Open Air e Primavera Sound: veja o que fazer em SP",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/ccpx-ed-sheeran-k-pop-open-air-e-primavera-sound-veja-o-que-fazer-em-sp.ghtml"
-    },
-    {
-      "name": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
-      "category": "show",
-      "desc": "DJ Vintage Culture transforma Boeing 737, ônibus e helicóptero militar em atrações de festa de música eletrônica em SP",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/02/dj-vintage-culture-transforma-boeing-737-onibus-e-helicoptero-militar-em-atracoes-de-festa-de-musica-eletronica-em-sp.ghtml"
     }
   ]
 }
