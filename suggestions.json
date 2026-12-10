@@ -1,8 +1,8 @@
 {
-  "updated_at": "08/12/2026 as 00:19",
+  "updated_at": "10/12/2026 as 01:16",
   "items": [
     {
-      "name": "A Caixa Preta – Versão Demo",
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -10,10 +10,10 @@
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/129309?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": ""
     },
     {
-      "name": "Nando Reis Especial 'Sou Delas' - Noites no Memorial",
+      "name": "O QUEBRA NOZES 2026",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -21,11 +21,160 @@
       "hours": "",
       "tags": [],
       "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/128543?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
+      "link": ""
     },
     {
-      "name": "Amália no TEATRO ESTÚDIO",
+      "name": "O DIABO VESTE PRADA – UM NOVO MUSICAL",
+      "category": "musical",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "musical"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
       "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Réveillon 2027 Terraço Notiê | Rito de Passagem",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "rooftop"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Farol Santander São Paulo 2026",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Patati Patatá Circo Show - Interlagos",
+      "category": "show",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "O Ovo e a Galinha",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "BLUEY AO VIVO - DIVERSÃO EM FAMÍLIA",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "infantil"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "2026 SEDE Conferência Profética",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Trade Connection 2027",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "A FILHA DA... comédia com REGINA DUARTE e GABRIELA DUARTE",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "SENHORA DOS AFOGADOS",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Espetáculo também passa pelo Teatro Renault; evento do Instituto Capobianco no Ibirapuera mistura shows, cena e comida",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -33,36 +182,12 @@
       "tags": [
         "teatro"
       ],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/128729?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "YOGateria (Yoga com Gatinhos) + Hora do Churu",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": "https://bileto.sympla.com.br/event/85262?mp_rloc=S%C3%A3o+Paulo&mp_rtil=Todos+os+eventos+em+S%C3%A3o+Paulo"
-    },
-    {
-      "name": "Premiação anunciou a listagem da 84ª edição nesta segunda-feira (7); Épico de Christopher Nolan recebeu nove indicações",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "feira"
-      ],
       "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "The Town abre vendas de ingressos, com trÃªs modalidades de entrada",
-      "category": "evento",
+      "name": "Museu da LÃ­ngua Portuguesa trata o idioma como elo entre os lusÃ³fonos",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -72,7 +197,7 @@
       "link": ""
     },
     {
-      "name": "Lola Young, Geese e Santos Bravos fazem sideshows do Lollapalooza",
+      "name": "Lulu Santos anuncia show em SP e no Rio; saiba preÃ§o e como comprar",
       "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -83,15 +208,13 @@
       "link": ""
     },
     {
-      "name": "Turma da MÃ´nica faz amigo secreto em espetÃ¡culo musical de Natal",
-      "category": "musical",
+      "name": "Djavan reÃºne sucessos da carreira em show no Pacaembu; veja agenda",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [
-        "musical"
-      ],
+      "tags": [],
       "source": "Guia Folha",
       "link": ""
     },
@@ -109,7 +232,7 @@
       "link": ""
     },
     {
-      "name": "Sesc Parque Dom Pedro 2Âº abre em SP com programacÌ§aÌo gratuita",
+      "name": "Sesc Parque Dom Pedro 2Âº abre no dia 19 com programaÃ§Ã£o gratuita",
       "category": "sesc",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -153,8 +276,8 @@
       "date": "",
       "hours": "",
       "tags": [
-        "estreia",
-        "exposicao"
+        "exposicao",
+        "estreia"
       ],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/shows-bares-festas-e-ate-esporte-noturna-sp-estreia-nesta-sexta-na-tv-globo-e-mostra-a-diversidade-da-vida-noturna-na-capital-paulista.ghtml"
