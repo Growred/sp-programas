@@ -1,8 +1,32 @@
 {
-  "updated_at": "10/12/2026 as 01:16",
+  "updated_at": "12/12/2026 as 03:57",
   "items": [
     {
-      "name": "Romeu e Julieta ao Som de Marisa Monte",
+      "name": "TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027",
+      "category": "passeio",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Nômade Festival 2027 com Anitta - Equilibrivm, BaianaSystem convida Gilberto Gil e muito mais.",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "festival"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben Jor",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -24,21 +48,8 @@
       "link": ""
     },
     {
-      "name": "O DIABO VESTE PRADA – UM NOVO MUSICAL",
-      "category": "musical",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "musical"
-      ],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
-      "category": "evento",
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -72,18 +83,20 @@
       "link": ""
     },
     {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
+      "name": "O DIABO VESTE PRADA – UM NOVO MUSICAL",
+      "category": "musical",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [],
+      "tags": [
+        "musical"
+      ],
       "source": "Sympla",
       "link": ""
     },
     {
-      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -105,7 +118,7 @@
       "link": ""
     },
     {
-      "name": "O Ovo e a Galinha",
+      "name": "Reveillon do Apocalipse da Reforma Tributária - Dr. Piraci",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -116,15 +129,35 @@
       "link": ""
     },
     {
-      "name": "BLUEY AO VIVO - DIVERSÃO EM FAMÍLIA",
+      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [
-        "infantil"
-      ],
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "GOP TUN no Edifício Martinelli l 11.12",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Um Violinista no Telhado",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
       "source": "Sympla",
       "link": ""
     },
@@ -140,81 +173,50 @@
       "link": ""
     },
     {
-      "name": "Trade Connection 2027",
+      "name": "O centro abriga roda-gigante, carrossel, patinação no gelo sem custo, enquanto a avenida Paulista ganha um portal iluminado",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
-      "source": "Sympla",
+      "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "A FILHA DA... comédia com REGINA DUARTE e GABRIELA DUARTE",
+      "name": "ConheÃ§a shoppings de SP para fazer compras e ver decoraÃ§Ãµes de Natal",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
-      "source": "Sympla",
+      "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "SENHORA DOS AFOGADOS",
+      "name": "'Vingadores: Doutor Destino' e 'Duna 3' antecipam estreias para esta terÃ§a",
       "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Espetáculo também passa pelo Teatro Renault; evento do Instituto Capobianco no Ibirapuera mistura shows, cena e comida",
-      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [
-        "teatro"
+        "estreia"
       ],
       "source": "Guia Folha",
       "link": ""
     },
     {
-      "name": "Museu da LÃ­ngua Portuguesa trata o idioma como elo entre os lusÃ³fonos",
-      "category": "passeio",
+      "name": "Mostra grÃ¡tis em SÃ£o Paulo retrata Luiz Gonzaga e sua infÃ¢ncia em Exu",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Lulu Santos anuncia show em SP e no Rio; saiba preÃ§o e como comprar",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Djavan reÃºne sucessos da carreira em show no Pacaembu; veja agenda",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
+      "tags": [
+        "exposicao"
+      ],
       "source": "Guia Folha",
       "link": ""
     },
@@ -245,6 +247,30 @@
       "link": ""
     },
     {
+      "name": "Djavan, Raça Negra, Gusttavo Lima com Leonardo, Virada Indígena, Palhapalooza: veja o que fazer em SP",
+      "category": "evento",
+      "desc": "Djavan, Raça Negra, Gusttavo Lima com Leonardo, Virada Indígena, Palhapalooza: veja o que fazer em SP",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/djavan-raca-negra-virada-indigena-palhapalooza-veja-o-que-fazer-em-sp.ghtml"
+    },
+    {
+      "name": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro de SP",
+      "category": "sesc",
+      "desc": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro d",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "teatro"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/sesc-inaugura-unidade-com-piscina-no-topo-teatro-e-arquitetura-triangular-no-terreno-do-antigo-treme-treme-no-centro-de-sp.ghtml"
+    },
+    {
       "name": "Memorial do Holocausto inaugura réplica do esconderijo de Anne Frank em SP",
       "category": "evento",
       "desc": "Memorial do Holocausto inaugura réplica do esconderijo de Anne Frank em SP",
@@ -254,33 +280,6 @@
       "tags": [],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/07/memorial-do-holocausto-inaugura-replica-do-esconderijo-de-anne-frank-em-sp.ghtml"
-    },
-    {
-      "name": "Hadestown estreia em SP em 2027 com Rodrigo Lombardi e Daniel Garcia no elenco",
-      "category": "evento",
-      "desc": "Hadestown estreia em SP em 2027 com Rodrigo Lombardi e Daniel Garcia no elenco",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "estreia"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/06/hadestown-estreia-em-sp-em-2027-com-rodrigo-lombardi-e-daniel-garcia-no-elenco.ghtml"
-    },
-    {
-      "name": "Shows, bares, festas e até esporte: Noturna SP estreia nesta sexta na TV Globo e mostra a diversidade da vida noturna na capital paulista",
-      "category": "show",
-      "desc": "Shows, bares, festas e até esporte: Noturna SP estreia nesta sexta na TV Globo e mostra a diversidade da vida noturna na",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "exposicao",
-        "estreia"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/04/shows-bares-festas-e-ate-esporte-noturna-sp-estreia-nesta-sexta-na-tv-globo-e-mostra-a-diversidade-da-vida-noturna-na-capital-paulista.ghtml"
     }
   ]
 }
