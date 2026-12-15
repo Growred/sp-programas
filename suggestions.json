@@ -1,9 +1,9 @@
 {
-  "updated_at": "12/12/2026 as 03:57",
+  "updated_at": "15/12/2026 as 08:16",
   "items": [
     {
-      "name": "TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027",
-      "category": "passeio",
+      "name": "7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL - FULL FACE 2027",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -26,53 +26,7 @@
       "link": ""
     },
     {
-      "name": "LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben Jor",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
       "name": "O QUEBRA NOZES 2026",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Réveillon 2027 Terraço Notiê | Rito de Passagem",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "rooftop"
-      ],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Farol Santander São Paulo 2026",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -96,8 +50,8 @@
       "link": ""
     },
     {
-      "name": "Romeu e Julieta ao Som de Marisa Monte",
-      "category": "evento",
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -118,7 +72,29 @@
       "link": ""
     },
     {
-      "name": "Reveillon do Apocalipse da Reforma Tributária - Dr. Piraci",
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027",
+      "category": "passeio",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Queremos! Gil-Scott Heron by Brian Jackson e yasiin bey",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -140,7 +116,7 @@
       "link": ""
     },
     {
-      "name": "GOP TUN no Edifício Martinelli l 11.12",
+      "name": "1º Congresso da Psicomotricidade Nacional 360°",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -151,7 +127,18 @@
       "link": ""
     },
     {
-      "name": "Um Violinista no Telhado",
+      "name": "Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa Aragon, Open Bar Premium, São Paulo",
+      "category": "bar",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Farol Santander São Paulo 2026",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -162,7 +149,7 @@
       "link": ""
     },
     {
-      "name": "2026 SEDE Conferência Profética",
+      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -173,8 +160,43 @@
       "link": ""
     },
     {
-      "name": "O centro abriga roda-gigante, carrossel, patinação no gelo sem custo, enquanto a avenida Paulista ganha um portal iluminado",
-      "category": "evento",
+      "name": "Samba da Rosa - Aniversário de 10 anos",
+      "category": "show",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "samba"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Banda reúne seis integrantes da fase que marcou o disco de 1997; pré-venda para clientes do Itaú começa nesta terça (15), às 11h",
+      "category": "show",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "No novo Lasai, vista para Ipanema e Dois IrmÃ£os Ã© coadjuvante do jantar",
+      "category": "restaurante",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "Natal em SP tem projeÃ§Ã£o de luzes, concertos, balÃ© e atraÃ§Ãµes infantis",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -195,32 +217,6 @@
       "link": ""
     },
     {
-      "name": "'Vingadores: Doutor Destino' e 'Duna 3' antecipam estreias para esta terÃ§a",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "estreia"
-      ],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Mostra grÃ¡tis em SÃ£o Paulo retrata Luiz Gonzaga e sua infÃ¢ncia em Exu",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "exposicao"
-      ],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
       "name": "A foto nas redes sociais mostra os seis ravioles sob bastante bottarga e o que aparenta ser uma chuva de ceboulette picada. O cardÃ¡pio fala em molho champanhe e um toque cÃ­trico. Na prÃ¡tica, o prato chega em cor monÃ³tona, doce e sem acidez",
       "category": "evento",
       "desc": "",
@@ -234,15 +230,13 @@
       "link": ""
     },
     {
-      "name": "Sesc Parque Dom Pedro 2Âº abre no dia 19 com programaÃ§Ã£o gratuita",
-      "category": "sesc",
+      "name": "Passaporte com visitas ilimitadas ao ZoolÃ³gico de SP volta a ser vendido",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [
-        "ao-ar-livre"
-      ],
+      "tags": [],
       "source": "Guia Folha",
       "link": ""
     },
