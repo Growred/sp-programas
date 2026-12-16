@@ -1,5 +1,5 @@
 {
-  "updated_at": "15/12/2026 as 08:16",
+  "updated_at": "16/12/2026 as 20:09",
   "items": [
     {
       "name": "7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL - FULL FACE 2027",
@@ -50,73 +50,7 @@
       "link": ""
     },
     {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Patati Patatá Circo Show - Interlagos",
-      "category": "show",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Romeu e Julieta ao Som de Marisa Monte",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
       "name": "Queremos! Gil-Scott Heron by Brian Jackson e yasiin bey",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "1º Congresso da Psicomotricidade Nacional 360°",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -138,6 +72,52 @@
       "link": ""
     },
     {
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Réveillon 2027 Terraço Notiê | Rito de Passagem",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "rooftop"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
       "name": "Farol Santander São Paulo 2026",
       "category": "evento",
       "desc": "",
@@ -149,7 +129,7 @@
       "link": ""
     },
     {
-      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
+      "name": "1º Congresso da Psicomotricidade Nacional 360°",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -173,8 +153,30 @@
       "link": ""
     },
     {
-      "name": "Banda reúne seis integrantes da fase que marcou o disco de 1997; pré-venda para clientes do Itaú começa nesta terça (15), às 11h",
-      "category": "show",
+      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "RÉVEILLON AMANHÃ SUEÑO 2027",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Nonada junta acervo de obras variadas de segunda mão com agenda cultural; livraria da Travessa muda de endereço em Pinheiros",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -217,26 +219,26 @@
       "link": ""
     },
     {
-      "name": "A foto nas redes sociais mostra os seis ravioles sob bastante bottarga e o que aparenta ser uma chuva de ceboulette picada. O cardÃ¡pio fala em molho champanhe e um toque cÃ­trico. Na prÃ¡tica, o prato chega em cor monÃ³tona, doce e sem acidez",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "exposicao"
-      ],
-      "source": "Guia Folha",
-      "link": ""
-    },
-    {
-      "name": "Passaporte com visitas ilimitadas ao ZoolÃ³gico de SP volta a ser vendido",
-      "category": "evento",
+      "name": "HÃ¡ muitos restaurantes chineses no Rio e eles tÃªm em comum vÃ¡rios de seus pratos e a simplicidade do ambiente, com raras exceÃ§Ãµes. Fundado hÃ¡ 20 anos por Eike Batista, entÃ£o no auge da fama e da fortuna, o Mr. Lam foge a essa regra.",
+      "category": "restaurante",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [],
+      "source": "Guia Folha",
+      "link": ""
+    },
+    {
+      "name": "TitÃ£s reÃºnem formaÃ§Ã£o do 'AcÃºstico MTV' em show de estreia em SP",
+      "category": "show",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "estreia"
+      ],
       "source": "Guia Folha",
       "link": ""
     },
