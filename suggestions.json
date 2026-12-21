@@ -1,9 +1,9 @@
 {
-  "updated_at": "18/12/2026 as 16:36",
+  "updated_at": "21/12/2026 as 20:03",
   "items": [
     {
-      "name": "Queremos! Kokoroko",
-      "category": "evento",
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -14,17 +14,6 @@
     },
     {
       "name": "O QUEBRA NOZES 2026",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben Jor",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -48,8 +37,30 @@
       "link": ""
     },
     {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
+      "name": "Farol Santander São Paulo 2026",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "VIII Curso de Capacitação em Cirurgia Robótica | Capacitación en Cirugía Robótica - Urologia",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Patati Patatá Circo Show - Interlagos",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -83,7 +94,7 @@
       "link": ""
     },
     {
-      "name": "Reveillon do Apocalipse da Reforma Tributária - Dr. Piraci",
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -94,7 +105,7 @@
       "link": ""
     },
     {
-      "name": "Farol Santander São Paulo 2026",
+      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -105,32 +116,21 @@
       "link": ""
     },
     {
-      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
+      "name": "BLUEY AO VIVO - DIVERSÃO EM FAMÍLIA",
       "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Samba da Rosa - Aniversário de 10 anos",
-      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [
-        "samba"
+        "infantil"
       ],
       "source": "Sympla",
       "link": ""
     },
     {
-      "name": "Jantar de Réveillon no Novotel Morumbi",
-      "category": "restaurante",
+      "name": "MUSEU DAS ILUSÕES SP | SHOPPING SP MARKET",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -140,8 +140,8 @@
       "link": ""
     },
     {
-      "name": "TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027",
-      "category": "passeio",
+      "name": "MARIA GADÚ & NOVA ORQUESTRA",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -162,7 +162,7 @@
       "link": ""
     },
     {
-      "name": "Antdot @ Ephigenia",
+      "name": "SENHORA DOS AFOGADOS",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -173,7 +173,7 @@
       "link": ""
     },
     {
-      "name": "Padre Marcelo Rossi, Lauana Prado e Baby do Brasil completam a festa, que tem 16 minutos de queima de fogos silenciosos",
+      "name": "Roteiro inclui títulos como 'O Amor Não Tira Férias', com Cameron Diaz, e 'Missão Resgate de Natal', com Arnold Schwarzenegger",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -184,9 +184,9 @@
       "link": ""
     },
     {
-      "name": "DocumentÃ¡rio sobre direito Ã  velhice LGBTQIA+ chega aos cinemas de SP",
-      "category": "cinema",
-      "desc": "",
+      "name": "Restaurantes, padarias e atÃ© bares de SP servem diferentes versÃµes",
+      "category": "restaurante",
+      "desc": "Brioche e sorvete viram parceiros do doce; roteiro inclui receitas francesa e espanhola",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
@@ -195,9 +195,9 @@
       "link": ""
     },
     {
-      "name": "Chou, em Pinheiros, une cozinha de excelÃªncia e cuidado com o cliente",
+      "name": "Veja boas opÃ§Ãµes de presentes para quem gosta de comer e de cozinhar",
       "category": "evento",
-      "desc": "",
+      "desc": "Lista reÃºne sugestÃµes de colunistas e repÃ³rteres da Folha por a partir de R$ 22",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
@@ -206,9 +206,9 @@
       "link": ""
     },
     {
-      "name": "SP ganha novas livrarias, com sebo no ButantÃ£ e loja de obras grÃ¡ficas",
-      "category": "evento",
-      "desc": "",
+      "name": "ConheÃ§a os novos restaurantes e bares que se destacaram em 2026",
+      "category": "restaurante",
+      "desc": "Colunistas, colaboradores e jornalistas da Folha e do UOL compuseram o jÃºri",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
@@ -228,15 +228,30 @@
       "link": ""
     },
     {
-      "name": "Alanis Morissette anuncia mais um show em SP; saiba como comprar",
+      "name": "Alcione, PÃ©ricles e JÃ£o fazem show no RÃ©veillon na avenida Paulista",
       "category": "show",
-      "desc": "",
+      "desc": "ProgramaÃ§Ã£o reÃºne estilos musicais de sertanejo a pop, alÃ©m de queima de fogos",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [],
+      "tags": [
+        "sertanejo"
+      ],
       "source": "Guia Folha",
       "link": ""
+    },
+    {
+      "name": "Sesc Parque Dom Pedro II é inaugurado com shows de Vanessa da Mata e Luedji Luna e espetáculo de Nathalia Timberg; veja programação",
+      "category": "sesc",
+      "desc": "Sesc Parque Dom Pedro II é inaugurado com shows de Vanessa da Mata e Luedji Luna e espetáculo de Nathalia Timberg; veja ",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "ao-ar-livre"
+      ],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/19/sesc-parque-dom-pedro-ii-e-inaugurado-com-shows-de-vanessa-da-mata-e-luedji-luna-e-espetaculo-de-nathalia-timberg-veja-programacao.ghtml"
     },
     {
       "name": "Do Brasil à Ásia, exposição no Museu da Língua Portuguesa celebra diversidade e conexão dos 9 países que falam nosso idioma",
@@ -261,19 +276,6 @@
       "tags": [],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/17/roberto-carlos-adia-show-em-sao-paulo-apos-ficar-resfriado-veja-nova-data.ghtml"
-    },
-    {
-      "name": "O que fazer em SP no Natal: de patinação no gelo a shows temáticos, veja atrações para toda a família",
-      "category": "show",
-      "desc": "O que fazer em SP no Natal: de patinação no gelo a shows temáticos, veja atrações para toda a família",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "infantil"
-      ],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/17/o-que-fazer-em-sp-no-natal-de-patinacao-no-gelo-a-shows-tematicos-veja-atracoes-para-toda-a-familia.ghtml"
     }
   ]
 }
