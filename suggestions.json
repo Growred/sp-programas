@@ -1,19 +1,8 @@
 {
-  "updated_at": "21/12/2026 as 20:03",
+  "updated_at": "23/12/2026 as 17:44",
   "items": [
     {
-      "name": "Museu da Imaginação 2026",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "O QUEBRA NOZES 2026",
+      "name": "AYRTON SENNA RACING DAY - 22° EDIÇÃO",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -24,7 +13,7 @@
       "link": ""
     },
     {
-      "name": "Nômade Festival 2027 com Anitta - Equilibrivm, BaianaSystem convida Gilberto Gil e muito mais.",
+      "name": "Nômade Festival 2027 com Anitta - Equilibrivm, Caetano, BaianaSystem convida Gilberto Gil e mais.",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -37,30 +26,8 @@
       "link": ""
     },
     {
-      "name": "Farol Santander São Paulo 2026",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "VIII Curso de Capacitação em Cirurgia Robótica | Capacitación en Cirugía Robótica - Urologia",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Patati Patatá Circo Show - Interlagos",
-      "category": "show",
+      "name": "Museu da Imaginação 2026",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -94,7 +61,62 @@
       "link": ""
     },
     {
-      "name": "Romeu e Julieta ao Som de Marisa Monte",
+      "name": "O QUEBRA NOZES 2026",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "VIII Curso de Capacitação em Cirurgia Robótica | Capacitación en Cirugía Robótica - Urologia",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Farol Santander São Paulo 2026",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Réveillon 2027 La Vieiras  Festa de Ano Novo All Inclusive com Música ao Vivo",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Processo Seletivo - Programas de Residência Médica Instituto Prevent Senior (IPS) - Ingresso 2027",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -116,31 +138,7 @@
       "link": ""
     },
     {
-      "name": "BLUEY AO VIVO - DIVERSÃO EM FAMÍLIA",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [
-        "infantil"
-      ],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "MUSEU DAS ILUSÕES SP | SHOPPING SP MARKET",
-      "category": "passeio",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "MARIA GADÚ & NOVA ORQUESTRA",
+      "name": "RÉVEILLON AMANHÃ SUEÑO 2027",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -151,7 +149,7 @@
       "link": ""
     },
     {
-      "name": "Réveillon 2027 São Paulo - All Inclusive - Le Club x 300 Sky Bar",
+      "name": "RÉVEILLON EPHIGENIA 2027",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -162,8 +160,8 @@
       "link": ""
     },
     {
-      "name": "SENHORA DOS AFOGADOS",
-      "category": "evento",
+      "name": "REVEILLON O'MALLEY'S | open bar & open food",
+      "category": "bar",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -173,7 +171,7 @@
       "link": ""
     },
     {
-      "name": "Roteiro inclui títulos como 'O Amor Não Tira Férias', com Cameron Diaz, e 'Missão Resgate de Natal', com Arnold Schwarzenegger",
+      "name": "Trem da Alegria volta ao palco para celebrar 40 anos de carreira; programação reúne apresentações de Tiee e de Dudu Nobre",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -228,17 +226,26 @@
       "link": ""
     },
     {
-      "name": "Alcione, PÃ©ricles e JÃ£o fazem show no RÃ©veillon na avenida Paulista",
-      "category": "show",
-      "desc": "ProgramaÃ§Ã£o reÃºne estilos musicais de sertanejo a pop, alÃ©m de queima de fogos",
+      "name": "Com Papai Noel justiceiro, veja cinco filmes para entrar no clima do Natal",
+      "category": "cinema",
+      "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
-      "tags": [
-        "sertanejo"
-      ],
+      "tags": [],
       "source": "Guia Folha",
       "link": ""
+    },
+    {
+      "name": "Natal e Réveillon em SP: veja bares e restaurantes com menus especiais e festas para celebrar a chegada de 2027",
+      "category": "restaurante",
+      "desc": "Natal e Réveillon em SP: veja bares e restaurantes com menus especiais e festas para celebrar a chegada de 2027",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "G1 Guia SP",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/22/natal-e-reveillon-em-sp-veja-bares-e-restaurantes-com-menus-especiais-e-festas-para-celebrar-a-chegada-de-2027.ghtml"
     },
     {
       "name": "Sesc Parque Dom Pedro II é inaugurado com shows de Vanessa da Mata e Luedji Luna e espetáculo de Nathalia Timberg; veja programação",
@@ -265,17 +272,6 @@
       ],
       "source": "G1 Guia SP",
       "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/18/do-brasil-a-asia-exposicao-no-museu-da-lingua-portuguesa-celebra-diversidade-e-conexao-dos-9-paises-que-falam-nosso-idioma.ghtml"
-    },
-    {
-      "name": "Roberto Carlos adia show em São Paulo após ficar resfriado; veja nova data",
-      "category": "show",
-      "desc": "Roberto Carlos adia show em São Paulo após ficar resfriado; veja nova data",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "G1 Guia SP",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/17/roberto-carlos-adia-show-em-sao-paulo-apos-ficar-resfriado-veja-nova-data.ghtml"
     }
   ]
 }
