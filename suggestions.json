@@ -1,8 +1,21 @@
 {
-  "updated_at": "23/12/2026 as 17:44",
+  "updated_at": "25/12/2026 as 17:29",
   "items": [
     {
-      "name": "AYRTON SENNA RACING DAY - 22° EDIÇÃO",
+      "name": "Nômade Festival 2027 com Anitta - Equilibrivm, Caetano, BaianaSystem convida Gilberto Gil e mais.",
+      "category": "evento",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [
+        "festival"
+      ],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "O QUEBRA NOZES 2026",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -13,14 +26,25 @@
       "link": ""
     },
     {
-      "name": "Nômade Festival 2027 com Anitta - Equilibrivm, Caetano, BaianaSystem convida Gilberto Gil e mais.",
-      "category": "evento",
+      "name": "Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa Aragon, Open Bar Premium, São Paulo",
+      "category": "bar",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "Samba do POEIRA PURA - São Paulo!",
+      "category": "show",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
       "hours": "",
       "tags": [
-        "festival"
+        "samba"
       ],
       "source": "Sympla",
       "link": ""
@@ -37,8 +61,8 @@
       "link": ""
     },
     {
-      "name": "Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa Aragon, Open Bar Premium, São Paulo",
-      "category": "bar",
+      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -61,28 +85,6 @@
       "link": ""
     },
     {
-      "name": "O QUEBRA NOZES 2026",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "VIII Curso de Capacitação em Cirurgia Robótica | Capacitación en Cirugía Robótica - Urologia",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
       "name": "Farol Santander São Paulo 2026",
       "category": "evento",
       "desc": "",
@@ -94,18 +96,7 @@
       "link": ""
     },
     {
-      "name": "MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio",
-      "category": "evento",
-      "desc": "",
-      "address": "Sao Paulo, SP",
-      "date": "",
-      "hours": "",
-      "tags": [],
-      "source": "Sympla",
-      "link": ""
-    },
-    {
-      "name": "Réveillon 2027 La Vieiras  Festa de Ano Novo All Inclusive com Música ao Vivo",
+      "name": "Romeu e Julieta ao Som de Marisa Monte",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -127,7 +118,18 @@
       "link": ""
     },
     {
-      "name": "INTO THE WOODS – CAMINHOS DA FLORESTA",
+      "name": "REVEILLON O'MALLEY'S | open bar & open food",
+      "category": "bar",
+      "desc": "",
+      "address": "Sao Paulo, SP",
+      "date": "",
+      "hours": "",
+      "tags": [],
+      "source": "Sympla",
+      "link": ""
+    },
+    {
+      "name": "TRACK DAY E TIME ATTACK EM INTERLAGOS - 15/01/2027",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -149,7 +151,7 @@
       "link": ""
     },
     {
-      "name": "RÉVEILLON EPHIGENIA 2027",
+      "name": "Queremos! Kokoroko",
       "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
@@ -160,8 +162,8 @@
       "link": ""
     },
     {
-      "name": "REVEILLON O'MALLEY'S | open bar & open food",
-      "category": "bar",
+      "name": "Réveillon 2027 São Paulo - All Inclusive - Le Club x 300 Sky Bar",
+      "category": "evento",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
@@ -171,8 +173,8 @@
       "link": ""
     },
     {
-      "name": "Trem da Alegria volta ao palco para celebrar 40 anos de carreira; programação reúne apresentações de Tiee e de Dudu Nobre",
-      "category": "evento",
+      "name": "Masp, Museu do Futebol e da Imigração funcionam no período de recesso; Itaú Cultural e Japan House têm entrada gratuita",
+      "category": "passeio",
       "desc": "",
       "address": "Sao Paulo, SP",
       "date": "",
